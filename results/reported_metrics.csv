@@ -1,0 +1,15 @@
+evaluation,metric,value,notes
+nested_cross_validation,ROC_AUC,0.6757,selected Gradient Boosting without class balancing
+nested_cross_validation,ROC_AUC_SD,0.0108,reported standard deviation
+nested_cross_validation,PR_AUC,0.5456,selected Gradient Boosting without class balancing
+independent_test,ROC_AUC,0.6940,independent held-out test set
+independent_test,PR_AUC,0.5668,independent held-out test set
+test_threshold_0.50,sensitivity,0.2780,default threshold
+test_threshold_0.50,specificity,0.8855,default threshold
+test_threshold_0.3802,sensitivity,0.6355,threshold selected from training out-of-fold predictions
+test_threshold_0.3802,specificity,0.6290,threshold selected from training out-of-fold predictions
+test_threshold_0.3802,accuracy,0.6314,threshold selected from training out-of-fold predictions
+test_threshold_0.3802,F1_score,0.5614,threshold selected from training out-of-fold predictions
+SHAP,mean_abs_aggregated_survey_year,0.2507,reported global importance
+SHAP,mean_abs_aggregated_region,0.1493,reported global importance
+SHAP,mean_abs_aggregated_childhood_fever,0.1134,reported global importance
