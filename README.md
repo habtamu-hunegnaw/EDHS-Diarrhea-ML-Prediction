@@ -161,7 +161,7 @@ EDHS-Diarrhea-ML-Prediction/
 ├── checkpoint/     # Experiment checkpoints (where included)
 ├── data/           # Data documentation and permitted data files
 ├── figures/        # Generated figures and visualizations
-├── model/          # Saved model artifacts (where included)
+├── models.rar/          # Saved model artifacts (where included)
 ├── notebooks/      # Analysis and experiment notebooks
 └── results/        # Evaluation outputs, tables, and result files
 ```
